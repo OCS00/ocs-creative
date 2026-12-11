@@ -20,7 +20,7 @@ const TR = {
     "Hesap açmazsınız. Adınızı, e-posta adresinizi, konumunuzu, rehberinizi ya da fotoğraflarınızı istemeyiz.",
     "Kariyer kaydınız ve ayarlarınız yalnızca cihazınızda durur; bize gönderilmez.",
     "Uygulama içi satın almalar Apple üzerinden yapılır. Kart ve ödeme bilgileriniz bize ulaşmaz.",
-    "Uygulamada üçüncü taraf reklam ve reklam amaçlı takip yoktur.",
+    "Uygulama Google AdMob ile reklam gösterir. Kişiselleştirilmiş reklam yalnızca siz izin verirseniz gösterilir.",
   ],
   sections: [
     ["1. Veri sorumlusu", [
@@ -37,9 +37,11 @@ const TR = {
       "Apple, geliştiricilere kişisel kimlik içermeyen toplu satış raporları sunar. İade talepleri Apple tarafından sonuçlandırılır.",
     ]],
     ["4. Reklamlar ve takip", [
-      "Uygulamanın bu sürümünde üçüncü taraf reklam gösterilmez, reklam yazılımı (SDK) bulunmaz, reklam kimliğiniz (IDFA) okunmaz ve başka şirketlerin uygulama ve sitelerindeki etkinliğiniz izlenmez.",
-      "Oyunun içinde geçen sponsorluk ve reklam çekimi gibi öğeler kurgunun parçasıdır; gerçek reklam değildir.",
-      "İleride uygulamaya reklam eklenirse bu politika önceden güncellenir, hangi reklam sağlayıcısının hangi veriyi işlediği burada açıkça yazılır ve kişiselleştirilmiş reklam için gereken izin sizden istenmeden hiçbir takip yapılmaz.",
+      "Uygulama, Google’ın AdMob hizmetiyle (Google Ireland Limited / Google LLC) iki tür reklam gösterir: mağazada kendi isteğinizle izleyip karşılığında yıldız kazandığınız ödüllü reklam ve biten bir maçtan çıkarken zaman zaman gösterilen tam ekran reklam. Maç sırasında reklam gösterilmez. Kalıcı bir ürün satın almış oyunculara maç arası reklam gösterilmez.",
+      "Reklamı göstermek, aynı reklamın sıklığını sınırlamak, sahte tıklamaları önlemek ve reklamın performansını ölçmek için Google şu verileri işler: cihaz tanımlayıcıları (izin verirseniz reklam kimliği, IDFA), IP adresiniz ve ondan türetilen yaklaşık konum, cihaz ve uygulama bilgileri (model, işletim sistemi, dil), reklamla etkileşiminiz ve tanılama verileri. Bu veriler doğrudan Google’a gider; biz görmeyiz ve saklamayız. Google bunları kendi politikasına göre işler: policies.google.com/technologies/partner-sites",
+      "Reklamlar ilk kez başlatılırken iOS sizden “izleme” izni ister. İzin vermezseniz reklam kimliğiniz okunmaz ve size kişiselleştirilmemiş reklam gösterilir; oyun aynı şekilde çalışır. Kararınızı iPhone Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden dilediğiniz an değiştirebilirsiniz.",
+      "Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de reklamlardan önce Google’ın onay formu gösterilir; onay vermeden kişisel veriye dayalı reklam sunulmaz. Verdiğiniz onayı uygulamada Ayarlar → “Reklam gizlilik tercihleri” ile değiştirebilir ya da geri alabilirsiniz.",
+      "Reklam içerikleri genel izleyiciye uygun düzeyle (ebeveyn rehberliği, PG) sınırlandırılmıştır. Oyunun içinde geçen sponsorluk ve reklam çekimi gibi öğeler kurgunun parçasıdır; gerçek reklam değildir.",
     ]],
     ["5. Game Center", [
       "Bu sürümde Game Center sıralama tabloları etkin değildir ve Game Center’a hiçbir veri gönderilmez. Tablolar etkinleştirildiğinde isteğe bağlı olacaktır: Game Center’a giriş yaptıysanız günlük senaryo puanınız ve galibiyet seriniz Game Center takma adınızla birlikte Apple’a gönderilir ve tablolarda diğer oyunculara görünür. Bu veriler Apple’ın gizlilik politikasına tabidir; Game Center’ı cihaz ayarlarından kapatabilirsiniz.",
@@ -58,13 +60,13 @@ const TR = {
       "Cihaz ayarlarınızda “Uygulama Geliştiricilerle Paylaş” açıksa Apple, çökme kayıtlarını ve kimliksiz kullanım istatistiklerini bizimle paylaşabilir. TestFlight üzerinden gönderdiğiniz geri bildirim ve ekran görüntüleri de bize ulaşır. Bunları yalnızca hataları gidermek için kullanırız.",
     ]],
     ["10. Paylaşım ve aktarım", [
-      "Kişisel verilerinizi satmayız, kiralamayız ve pazarlama amacıyla kimseyle paylaşmayız. Yukarıda sayılan Apple hizmetleri dışında uygulama hiçbir üçüncü tarafa veri göndermez.",
+      "Kişisel verilerinizi satmayız ve kiralamayız. Uygulama yalnızca yukarıda sayılan Apple hizmetlerine ve reklamlar için Google’a veri gönderir. Google bu verileri Türkiye ve bulunduğunuz ülke dışındaki sunucularda (Amerika Birleşik Devletleri dahil) işleyebilir.",
     ]],
     ["11. Saklama ve silme", [
       "Cihazdaki tüm oyun verileri, uygulamayı sildiğinizde kalıcı olarak silinir. Bizde tutulan bir hesabınız olmadığı için ayrıca silinecek bir kayıt yoktur. Game Center verilerinizi Apple Kimliği ayarlarınızdan yönetebilirsiniz.",
     ]],
     ["12. Çocuklar", [
-      "Uygulama kişisel veri toplamadığı için çocuklardan da bilerek kişisel veri toplanmaz. Uygulama içi satın almalar gerçek para ile yapılır; ebeveynler cihazdaki Ekran Süresi ayarlarından satın almaları kapatabilir ya da “Satın Almadan Önce Sor” özelliğini kullanabilir.",
+      "Uygulama 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplanmaz. Uygulama içi satın almalar gerçek para ile yapılır; ebeveynler cihazdaki Ekran Süresi ayarlarından satın almaları kapatabilir ya da “Satın Almadan Önce Sor” özelliğini kullanabilir.",
     ]],
     ["13. Haklarınız", [
       "6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 11. maddesi ve uygulanabildiği ölçüde Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) kapsamında; hakkınızda veri işlenip işlenmediğini öğrenme, işlenen veriye erişme, düzeltilmesini ya da silinmesini isteme ve işlemeye itiraz etme haklarına sahipsiniz. Talebinizi aşağıdaki adrese iletebilirsiniz; en geç 30 gün içinde yanıtlarız. Ayrıca Kişisel Verileri Koruma Kurulu’na ya da bulunduğunuz ülkenin veri koruma kurumuna şikâyette bulunabilirsiniz.",
@@ -87,7 +89,7 @@ const EN = {
     "There is no account. We do not ask for your name, email address, location, contacts or photos.",
     "Your career save and settings stay on your device and are not sent to us.",
     "In-app purchases are handled by Apple. Your card and payment details never reach us.",
-    "The App contains no third-party advertising and no tracking for advertising.",
+    "The App shows ads through Google AdMob. Personalised ads are shown only if you allow it.",
   ],
   sections: [
     ["1. Data controller", [
@@ -104,9 +106,11 @@ const EN = {
       "Apple gives developers aggregate sales reports that contain no personal identity. Refund requests are decided by Apple.",
     ]],
     ["4. Advertising and tracking", [
-      "This version of the App shows no third-party ads, contains no advertising SDK, does not read your advertising identifier (IDFA) and does not track your activity across other companies’ apps and websites.",
-      "Sponsorship deals and commercial shoots that appear inside the game are part of the fiction, not real advertising.",
-      "If advertising is added to the App in the future, this policy will be updated beforehand, the advertising provider and the data it processes will be named here, and no tracking will take place before you are asked for the permission that personalised advertising requires.",
+      "The App shows two kinds of ads through Google’s AdMob service (Google Ireland Limited / Google LLC): a rewarded ad that you choose to watch in the store in return for stars, and a full-screen ad shown now and then on the way out of a finished match. No ads are shown during a match. Players who have bought a permanent product see no ads between matches.",
+      "To show the ad, limit how often the same ad appears, prevent fraudulent clicks and measure ad performance, Google processes: device identifiers (the advertising identifier, IDFA, if you allow it), your IP address and an approximate location derived from it, device and app information (model, operating system, language), your interaction with the ad, and diagnostic data. This data goes directly to Google; we do not see or store it. Google processes it under its own policy: policies.google.com/technologies/partner-sites",
+      "When ads are first started, iOS asks for your permission to “track”. If you decline, your advertising identifier is not read and you are shown non-personalised ads; the game works the same. You can change your decision at any time in iPhone Settings → Privacy & Security → Tracking.",
+      "In the European Economic Area, the United Kingdom and Switzerland, Google’s consent form is shown before any ad; no ads based on personal data are served without your consent. You can change or withdraw your consent in the App under Settings → “Ad privacy choices”.",
+      "Ad content is limited to a level suitable for general audiences (parental guidance, PG). Sponsorship deals and commercial shoots that appear inside the game are part of the fiction, not real advertising.",
     ]],
     ["5. Game Center", [
       "Game Center leaderboards are not active in this version and no data is sent to Game Center. When they are enabled they will be optional: if you are signed in to Game Center, your daily scenario score and your winning streak are sent to Apple together with your Game Center nickname and are visible to other players on the leaderboards. This data is governed by Apple’s privacy policy; you can turn Game Center off in your device settings.",
@@ -125,13 +129,13 @@ const EN = {
       "If “Share With App Developers” is on in your device settings, Apple may share crash logs and usage statistics without identity with us. Feedback and screenshots you send through TestFlight also reach us. We use these only to fix bugs.",
     ]],
     ["10. Sharing and transfers", [
-      "We do not sell, rent or share your personal data for marketing. Apart from the Apple services listed above, the App sends no data to any third party.",
+      "We do not sell or rent your personal data. The App sends data only to the Apple services listed above and, for ads, to Google. Google may process this data on servers outside your country, including in the United States.",
     ]],
     ["11. Retention and deletion", [
       "All game data on your device is permanently removed when you delete the App. Because you have no account with us, there is no further record to delete. You can manage your Game Center data in your Apple Account settings.",
     ]],
     ["12. Children", [
-      "Because the App does not collect personal data, it does not knowingly collect personal data from children. In-app purchases use real money; parents can turn purchases off in Screen Time settings or use “Ask to Buy”.",
+      "The App is not directed to children under 13 and does not knowingly collect personal data from them. In-app purchases use real money; parents can turn purchases off in Screen Time settings or use “Ask to Buy”.",
     ]],
     ["13. Your rights", [
       "Under Article 11 of Turkish Law No. 6698 on the Protection of Personal Data (KVKK) and, where it applies, the EU General Data Protection Regulation (GDPR), you have the right to learn whether data about you is processed, to access it, to have it corrected or erased, and to object to processing. Send your request to the address below and we will reply within 30 days. You may also lodge a complaint with the Turkish Personal Data Protection Board or the data protection authority of your country.",

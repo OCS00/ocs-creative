@@ -81,7 +81,7 @@ export default function OnNumaraPage() {
           <div>
             <h2 className="on-h2 !mt-0">Yakında App Store’da.</h2>
             <p className="mt-4 max-w-md leading-relaxed">
-              Tek oyunculu futbol kariyeri. Ücretsiz indirilir, hesap gerektirmez ve çevrimdışı oynanır. İsteğe bağlı uygulama içi satın almalar sunar.
+              Tek oyunculu futbol kariyeri. Ücretsiz indirilir, hesap gerektirmez ve çevrimdışı oynanır. Reklam içerir ve isteğe bağlı uygulama içi satın almalar sunar; maçın içinde reklam yoktur.
             </p>
           </div>
           <div id="destek" className="scroll-mt-28">
