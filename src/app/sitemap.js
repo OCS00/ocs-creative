@@ -11,6 +11,8 @@ export default async function sitemap() {
     { route: "/projeler", priority: 0.9, changeFrequency: "weekly" },
     { route: "/hakkimda", priority: 0.8, changeFrequency: "monthly" },
     { route: "/iletisim", priority: 0.8, changeFrequency: "monthly" },
+    { route: "/onnumara", priority: 0.8, changeFrequency: "monthly" },
+    { route: "/onnumara/gizlilik", priority: 0.3, changeFrequency: "yearly" },
     { route: "/yasal", priority: 0.3, changeFrequency: "yearly" },
   ].map(({ route, priority, changeFrequency }) => ({
     url: `${baseUrl}${route}`,

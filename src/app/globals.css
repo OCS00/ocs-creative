@@ -37,3 +37,12 @@ body {
   background: rgba(79, 70, 229, 0.3); /* İndigo arkaplan */
   color: #fff;
 }
+/* On Numara sayfaları (/onnumara): oyunun kendi görünümü */
+.on-numara { background: #0D1411; color: #E7ECE6; font-family: var(--on-text), system-ui, sans-serif; }
+.on-numara .on-display { font-family: var(--on-display), "Arial Narrow", sans-serif; font-weight: 700; text-transform: uppercase; }
+.on-numara .on-label { font-family: var(--on-display), sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.95rem; color: #37A150; }
+.on-numara .on-h2 { font-family: var(--on-display), sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.12; margin-top: 0.4rem; }
+.on-numara .on-plate { display: inline-block; background: #37A150; color: #0D1411; padding: 0.1em 0.5em; transform: skewX(-8deg); }
+.on-numara .on-plate > span { display: inline-block; transform: skewX(8deg); }
+.on-numara .on-rule { border-top: 2px solid #E7ECE6; }
+.on-numara :focus-visible { outline: 3px solid #37A150; outline-offset: 3px; }

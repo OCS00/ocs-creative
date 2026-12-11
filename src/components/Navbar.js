@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { name: "Projeler", href: "/projeler" },
   { name: "Hakkımızda", href: "/hakkimda" },
   { name: "Hizmetler", href: "/hizmetler" }, 
+  { name: "On Numara", href: "/onnumara" },
   { name: "İletişim", href: "/iletisim" },
 ];
 
@@ -58,7 +59,7 @@ export default function Navbar() {
               key={link.name}
               href={link.href}
               className={`text-sm font-medium transition-colors relative hover:text-white ${
-                pathname === link.href ? "text-white" : "text-gray-400"
+                (link.href === "/" ? pathname === "/" : pathname?.startsWith(link.href)) ? "text-white" : "text-gray-400"
               }`}
             >
               {link.name}

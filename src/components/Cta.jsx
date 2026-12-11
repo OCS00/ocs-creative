@@ -11,7 +11,8 @@ export default function Cta() {
   let mouseY = useMotionValue(0);
   const maskImage = useMotionTemplate`radial-gradient(400px circle at ${mouseX}px ${mouseY}px, black, transparent)`;
 
-  if (pathname && pathname.startsWith('/studio')) {
+  // Ajans teklif çağrısı oyun sayfalarında (/onnumara) gösterilmez.
+  if (pathname && (pathname.startsWith('/studio') || pathname.startsWith('/onnumara'))) {
     return null;
   }
 
