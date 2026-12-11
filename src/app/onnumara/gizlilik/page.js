@@ -42,7 +42,7 @@ const TR = {
       "İleride uygulamaya reklam eklenirse bu politika önceden güncellenir, hangi reklam sağlayıcısının hangi veriyi işlediği burada açıkça yazılır ve kişiselleştirilmiş reklam için gereken izin sizden istenmeden hiçbir takip yapılmaz.",
     ]],
     ["5. Game Center", [
-      "Sıralama tabloları Apple’ın Game Center hizmetiyle çalışır ve isteğe bağlıdır. Game Center’a giriş yaptıysanız günlük senaryo puanınız ve galibiyet seriniz Game Center takma adınızla birlikte Apple’a gönderilir ve tablolarda diğer oyunculara görünür. Bu veriler Apple’ın gizlilik politikasına tabidir; Game Center’ı cihaz ayarlarından kapatabilirsiniz.",
+      "Bu sürümde Game Center sıralama tabloları etkin değildir ve Game Center’a hiçbir veri gönderilmez. Tablolar etkinleştirildiğinde isteğe bağlı olacaktır: Game Center’a giriş yaptıysanız günlük senaryo puanınız ve galibiyet seriniz Game Center takma adınızla birlikte Apple’a gönderilir ve tablolarda diğer oyunculara görünür. Bu veriler Apple’ın gizlilik politikasına tabidir; Game Center’ı cihaz ayarlarından kapatabilirsiniz.",
     ]],
     ["6. Bildirimler", [
       "Uygulama yalnızca cihazınızda planlanan yerel hatırlatmalar gönderir; anlık bildirim (push) sunucusu kullanmaz ve bildirim için bize bir cihaz kimliği ulaşmaz. İzin, bildirimleri Ayarlar’dan açtığınızda istenir ve dilediğiniz an geri alınabilir.",
@@ -109,7 +109,7 @@ const EN = {
       "If advertising is added to the App in the future, this policy will be updated beforehand, the advertising provider and the data it processes will be named here, and no tracking will take place before you are asked for the permission that personalised advertising requires.",
     ]],
     ["5. Game Center", [
-      "Leaderboards use Apple’s Game Center and are optional. If you are signed in to Game Center, your daily scenario score and your winning streak are sent to Apple together with your Game Center nickname and are visible to other players on the leaderboards. This data is governed by Apple’s privacy policy; you can turn Game Center off in your device settings.",
+      "Game Center leaderboards are not active in this version and no data is sent to Game Center. When they are enabled they will be optional: if you are signed in to Game Center, your daily scenario score and your winning streak are sent to Apple together with your Game Center nickname and are visible to other players on the leaderboards. This data is governed by Apple’s privacy policy; you can turn Game Center off in your device settings.",
     ]],
     ["6. Notifications", [
       "The App only sends local reminders scheduled on your device; it uses no push server and no device identifier reaches us for notifications. Permission is requested when you turn notifications on in Settings and can be withdrawn at any time.",
